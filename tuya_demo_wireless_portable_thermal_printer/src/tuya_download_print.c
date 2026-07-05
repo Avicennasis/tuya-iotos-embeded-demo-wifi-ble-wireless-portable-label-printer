@@ -97,7 +97,7 @@ VOID tuya_down_print_set_len(UINT_T total_len)
 }
 /**
 * @function:tuya_down_print_splice_url
-* @brief: srtcat two url
+* @brief: strcat two URLs
 * @param[in]: str_1 first_url
 * @param[in]: str_2 second_url
 * @return: none
@@ -116,7 +116,7 @@ VOID tuya_down_print_splice_url(UCHAR_T *str_1, UCHAR_T *str_2)
 }
 /**
 * @function:tuya_down_print_start
-* @brief:creat semaphore start print 
+* @brief:create semaphore start print 
 * @param[in]: none
 * @return: none
 */
@@ -149,7 +149,7 @@ STATIC OPERATE_RET iot_download_image_cb(IN PVOID_T priv_data, IN CONST UINT_T t
 
     PR_NOTICE("total_len:%d offset:%d len:%d", total_len, offset, len);
     
-    /* if view dowaload date open this macro */
+    /* if view download data open this macro */
     #if 0   
     INT_T i;
     for (i = 0; i < len; i++) {

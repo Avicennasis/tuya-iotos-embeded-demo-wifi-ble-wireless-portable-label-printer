@@ -92,7 +92,7 @@ STATIC VOID tuya_motor_set_motor_phases(CONST UINT8_T phase[4])
 }
 /**
 * @function:tuya_motor_idle_motor
-* @brief: idel status no power consumption
+* @brief: idle status no power consumption
 * @param[in]: none
 * @return: none
 */

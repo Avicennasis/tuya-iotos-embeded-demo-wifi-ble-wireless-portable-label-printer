@@ -134,7 +134,7 @@ OPERATE_RET tuya_bmp_handle_release(BMP_HANDLE handle)
 * @param[in]: handle -> bmp handle
 * @param[out]: out_buf -> parsed data
 * @param[out]: proc_offset -> valid data offset
-* @return: success -> OPRT_OK fali -> else
+* @return: success -> OPRT_OK fail -> else
 */
 OPERATE_RET tuya_bmp_parse_data(IN BMP_HANDLE handle, IN UCHAR_T *data, IN UINT_T datalen, OUT UCHAR_T **out_buf, OUT INT_T *proc_offset)
 {
